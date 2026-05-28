@@ -1,0 +1,26 @@
+body {
+    background-image: url(img/ChatGPT\ Image\ 27\ de\ mai.\ de\ 2026\,\ 15_50_15.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.opcenter {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.disk {
+    background-image: url(img/ChatGPT\ Image\ 27\ de\ mai.\ de\ 2026\,\ 15_51_05.png);
+    background-color: transparent;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 200px;
+    height: 200px;
+    border-radius: 100%;
+    border: 2px solid red;
+}
